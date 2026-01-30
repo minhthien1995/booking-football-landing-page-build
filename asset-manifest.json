@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/booking-football-landing-page-build/static/css/main.5e7069f1.css",
+    "main.js": "/booking-football-landing-page-build/static/js/main.004654c1.js",
+    "index.html": "/booking-football-landing-page-build/index.html",
+    "main.5e7069f1.css.map": "/booking-football-landing-page-build/static/css/main.5e7069f1.css.map",
+    "main.004654c1.js.map": "/booking-football-landing-page-build/static/js/main.004654c1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5e7069f1.css",
+    "static/js/main.004654c1.js"
+  ]
+}
